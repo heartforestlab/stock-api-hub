@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# 测试 / 覆盖率
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# 工具
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
+*.swp
+
+# 环境
+.env
+*.log

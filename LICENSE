@@ -1,0 +1,57 @@
+MIT License
+
+Copyright (c) 2026 heartforestlab
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+附加声明 / ADDITIONAL NOTICES
+
+1) 版权归属 / Copyright
+本项目源代码、文档与接口封装逻辑版权归作者 heartforestlab 所有。
+源代码采用上方 MIT License 授权；MIT 为宽松许可，允许使用、复制、
+修改、合并、发布、分发与再许可，但必须保留本版权声明与许可文本。
+
+本项目封装的第三方数据接口（东方财富、腾讯财经、新浪财经、网易财经、
+同花顺、雪球等）所返回数据的知识产权归各平台所有。本项目仅对公开接口
+做技术封装，不拥有、不复制、不转售任何原始数据，也不代表与上述平台
+存在任何授权、合作、关联或背书关系。相关名称与商标归各自权利人所有。
+
+2) 署名与出处请求 / Attribution Request
+转载、引用或基于本项目进行二次开发时，作者恳请使用者：
+  - 显著标注原作者 heartforestlab (https://github.com/heartforestlab)；
+  - 注明原始出处 https://github.com/heartforestlab/stock-api-hub；
+  - 保留本版权声明、免责声明与 LICENSE 文件，不得删除或篡改；
+  - 衍生作品在显著位置说明"基于 stock-api-hub 修改/衍生"并保留原仓库链接；
+  - 不得以本项目名义提供收费服务，不得声称获得数据平台官方授权。
+说明：上述署名要求属于作者对署名与出处的明确约定与请求；鉴于代码采用
+MIT 宽松许可，其性质为署名约定，而非对 MIT 授权条款的限制。
+
+3) 数据来源与合规 / Data Sources & Compliance
+本库封装的是各网站网页/App 前端使用的公开异步数据接口，
+并非官方开放 API，无 SLA 保证，可能随时变更、限频或停止服务。
+使用者应自行遵守目标平台的服务条款与 robots 规则，控制请求频率。
+商用、实盘或高频场景请采购具备数据授权的商业行情源
+（东财 Choice、同花顺 iFinD、Wind、交易所 Level-2 等）。
+
+4) 免责声明 / Disclaimer
+本库仅供个人学习与技术研究使用，不构成任何投资建议。
+数据来自公开接口，可能有延迟、缺失或错误，不做实时性/完整性/准确性保证。
+因使用或无法使用本库所产生的一切后果，由使用者自行承担。
